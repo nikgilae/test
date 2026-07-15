@@ -1,0 +1,46 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/v1/partners",
+    "query_params": {
+      "address_id": "12345 (необязательный)"
+    },
+    "headers": {
+      "Authorization": "Bearer <token>"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "partners": [
+        {
+          "id": "uuid",
+          "name": "METRO",
+          "logo_url": "https://metro.com/logo/metro.png",
+          "delivery": {
+            "type": "scheduled",
+            "date": "2026-07-15",
+            "time_from": "21:00",
+            "time_to": "23:00"
+          },
+          "external_link": "https://metro.com/order?ref=app"
+        },
+        {
+          "id": "uuid",
+          "name": "ВкусВилл",
+          "logo_url": "https://vkusvill.com/logo/vkusvill.png",
+          "delivery": {
+            "type": "express",
+            "min_minutes": 20,
+            "max_minutes": 60
+          },
+          "external_link": "https://vkusvill.com/order?ref=app"
+        }
+      ],
+      "address_used": {
+        "id": "uuid",
+        "default": true
+      }
+    }
+  }
+}
